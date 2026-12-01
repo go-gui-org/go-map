@@ -5,6 +5,12 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+## [v0.35.0] - 2026-12-01
+
+### Changed
+
+- **Bump go-gui v0.100.1 to v0.101.0 (#118).** Dependency update.
+
 ## [v0.34.0] - 2026-11-27
 
 ### Changed
