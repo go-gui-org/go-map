@@ -12,7 +12,7 @@ import "github.com/go-gui-org/go-gui/gui"
 // empty by design) — consumers opt in by setting Name explicitly on
 // each layer they want listed.
 //
-// Each rendered row is a gui.Toggle bound to the layer's Visible
+// Each rendered row is a gui.Checkbox bound to the layer's Visible
 // flag. Clicking the toggle flips Visible via SetLayerVisible, which
 // bumps the map's draw-cache version and redraws. Opacity is not
 // exposed here; the toggle tracks the boolean visibility flag only.
@@ -60,7 +60,7 @@ type legendView struct {
 // GenerateLayout rebuilds the row list from the current layer
 // registry, then hands the inner Column to
 // gui.GenerateViewLayout so the tree walk picks up Title +
-// Toggle children.
+// Checkbox children.
 func (lv *legendView) GenerateLayout(w *gui.Window) gui.Layout {
 	return gui.GenerateViewLayout(buildLegend(w, lv.cfg), w)
 }
@@ -97,7 +97,7 @@ func buildLegend(w *gui.Window, c LegendCfg) gui.View {
 		if c.Focusable {
 			focusID = c.ID + "/" + layerID
 		}
-		content = append(content, gui.Toggle(gui.ToggleCfg{
+		content = append(content, gui.Checkbox(gui.CheckboxCfg{
 			ID:            focusID,
 			Label:         l.Name,
 			Selected:      l.Visible,
@@ -131,7 +131,7 @@ func buildLegend(w *gui.Window, c LegendCfg) gui.View {
 
 // toggleLayerVisible flips Visible on the named layer. No-op when
 // absent so a stale row in a hot click path cannot force per-frame
-// OnDraw re-runs. Split from the Toggle OnClick closure so tests
+// OnDraw re-runs. Split from the Checkbox OnClick closure so tests
 // drive the mutation without having to reconstruct a layout tree.
 func toggleLayerVisible(w *gui.Window, mapID, layerID string) {
 	l, ok := readLayers(w, mapID).Get(layerID)
