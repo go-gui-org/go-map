@@ -5,6 +5,14 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+## [v0.36.0] - 2026-12-22
+
+### Changed
+
+- **Bump go-gui v0.101.0 to v0.102.0 (#122).** Dependency update. go-gui
+  v0.102.0 has breaking changes, so read its changelog before you upgrade. The
+  map legend now uses `gui.Checkbox`, the new name of `gui.Toggle`.
+
 ## [v0.35.0] - 2026-12-01
 
 ### Changed
