@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/go-gui-org/go-gui v0.101.0
 	golang.org/x/sync v0.25.0
-	golang.org/x/tools v0.53.0
+	golang.org/x/tools v0.54.0
 )
 
 require (
@@ -22,7 +22,7 @@ require (
 	github.com/yuin/goldmark v1.8.7 // indirect
 	github.com/yuin/goldmark-emoji v1.0.6 // indirect
 	golang.org/x/image v0.48.0 // indirect
-	golang.org/x/mod v0.43.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/mod v0.44.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 )
