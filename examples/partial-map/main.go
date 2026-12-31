@@ -20,7 +20,7 @@ var src = tile.OSMWithUserAgent(
 )
 
 func main() {
-	gui.SetTheme(gui.ThemeDark.WithBorders(true))
+	gui.SetTheme(gui.ThemeDark)
 	cfg := gui.WindowCfg{
 		Title:  "go-map — partial",
 		Width:  1100,
